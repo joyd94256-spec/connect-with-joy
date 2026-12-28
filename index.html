@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="Connect with Joy — the personal website of Rakesh Debnath Joy.">
+<title>Connect with Joy | Rakesh Debnath Joy</title>
+<style>
+:root{--bg:#0b1220;--panel:#142238;--text:#edf2fa;--muted:#a8b5c8;--line:#2a3a52;--accent:#8bcaff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#294768 0,transparent 50%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{width:min(920px,calc(100% - 32px));margin:auto}
+header{text-align:center;padding:54px 0 36px}
+.photo{width:min(100%,560px);aspect-ratio:16/9;object-fit:cover;object-position:center 42%;border-radius:22px;border:1px solid #526985;box-shadow:0 18px 55px #0006;margin:0 auto 28px;display:block;background:#142238}
+h1{font-size:clamp(2rem,7vw,3.7rem);line-height:1.12;letter-spacing:-.045em;margin:0}
+.sub{color:var(--muted);margin:12px 0 24px}
+.socials{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+.socials a{color:var(--text);text-decoration:none;border:1px solid var(--line);background:#142238;padding:9px 15px;border-radius:999px;transition:.2s}
+.socials a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+main{padding:8px 0 48px}
+section{background:linear-gradient(145deg,#142238f5,#101b2df5);border:1px solid var(--line);border-radius:22px;padding:26px;margin:18px 0}
+h2{font-size:1.25rem;margin:0 0 14px}
+.timeline{display:grid;gap:20px}.item{border-left:2px solid #69b5f1;padding:0 0 2px 18px}
+.year{color:var(--accent);font-weight:700;font-size:.94rem}
+.school{font-weight:650;margin:3px 0}.detail{color:var(--muted);margin:0;font-size:.96rem}
+.contact{color:var(--accent);text-decoration:none;overflow-wrap:anywhere}
+footer{text-align:center;color:#8190a6;padding:0 0 28px;font-size:.88rem}
+@media(max-width:540px){header{padding-top:30px}.photo{border-radius:16px}section{padding:21px}}
+</style>
+</head>
+<body><div class="wrap">
+<header>
+<img class="photo" src="profile.jpg" alt="Rakesh Debnath Joy" onerror="this.style.display='none'">
+<h1>Connect with Joy</h1>
+<p class="sub">A Personal Space to Know Me, My Journey &amp; My Work</p>
+<nav class="socials" aria-label="Social media">
+<a href="https://www.facebook.com/share/1ChEzvyfMo/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
+<a href="https://www.instagram.com/neurojoy_0?gwpx=MWY0ZW13OHJhNDdkNA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener">Instagram</a>
+<a href="https://x.com/rakeshdjoy?s=11" target="_blank" rel="noopener">X</a>
+<a href="https://www.linkedin.com/in/rakesh-debnath-joy-a72964413?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://www.threads.com/@neurojoy_0?igshid=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener">Threads</a>
+<a href="https://www.tiktok.com/@whoknows007s?_r=1&amp;_t=ZS-9CbwTjVTx22" target="_blank" rel="noopener">TikTok</a>
+<a href="mailto:joyd94256@gmail.com">Email</a>
+</nav>
+</header>
+<main>
+<section><h2>About</h2><p>Welcome to Connect with Joy — my personal space on the web. Explore my education, interests and creative journey, and feel free to connect through my social profiles.</p></section>
+<section><h2>Education</h2><div class="timeline">
+<article class="item"><div class="year">2013–2015</div><div class="school">YWCA Nursery School &amp; Kindergarten</div></article>
+<article class="item"><div class="year">2015–2025</div><div class="school">Barishal Government Model School and College</div><p class="detail">Class 1 – Class 10</p></article>
+<article class="item"><div class="year">Academic Session 2025–2026</div><div class="school">Government Barisal College</div><p class="detail">Higher Secondary Certificate (HSC)</p><p class="detail">Expected Graduation: 2027</p></article>
+</div></section>
+<section><h2>Contact</h2><a class="contact" href="mailto:joyd94256@gmail.com">joyd94256@gmail.com</a></section>
+</main>
+<footer>© <span id="year"></span> Connect with Joy · Rakesh Debnath Joy</footer>
+</div><script>document.getElementById('year').textContent=new Date().getFullYear()</script></body>
+</html>
